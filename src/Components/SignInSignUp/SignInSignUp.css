@@ -1,0 +1,192 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  margin: auto;
+  margin-top: 90px;
+  width: 500px;
+  background: #b48a96;
+  padding-bottom: 22px;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  width: 100%;
+  margin-top: 30px;
+}
+
+/* .upperline {
+  width: 130px;
+  height: 6px;
+  background: #1d2b64;
+  border-radius: 9px;
+} */
+
+.text {
+  color: #1d2b64;
+  font-size: 48px;
+  font-weight: 600;
+}
+
+.underline {
+  width: 100px;
+  height: 6px;
+  background: #1d2b64;
+  border-radius: 9px;
+}
+
+.inputs {
+  margin-top: 38px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.input {
+  display: flex;
+  align-items: center;
+  margin: auto;
+  width: 400px;
+  height: 80px;
+  background: #c5c1c1;
+  border-radius: 6px;
+}
+
+.input img {
+  margin: 0px 30px;
+}
+
+.inputs input {
+  height: 50px;
+  width: 400px;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #272727;
+  font-size: 19px;
+}
+
+.forgot-password {
+  padding-left: 62px;
+  margin-top: 27px;
+  color: #272727;
+  font-size: 18px;
+}
+
+.forgot-password span {
+  color: #1d2b64;
+  gap: 30px;
+  margin: 60px auto;
+}
+
+.confirm {
+  width: 300px;
+}
+
+.submit-container {
+  display: flex;
+  gap: 30px;
+  margin: 30px auto;
+  justify-content: center;
+}
+
+.toggle-btn {
+  width: 170px;
+  height: 59px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50px;
+  font-size: 19px;
+  font-weight: 700;
+  cursor: pointer;
+  background: #c5c1c1;
+  color: #797878;
+  transition: background 0.18s ease, color 0.18s ease, transform 0.08s ease;
+  outline: none;
+}
+
+.toggle-btn.active {
+  color: white;
+  background: #1d2b64;
+  border: 2px solid #1d2b64;
+}
+
+/* .submit {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 170px;
+  height: 59px;
+  color: #d1c8c8;
+  background: #1d2b64;
+  border-radius: 50px;
+  font-size: 19px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.submit .gray {
+  background: #c5c1c1;
+  color: #797878;
+} */
+
+.error {
+  color: red;
+  margin-top: 12px;
+  text-align: center;
+}
+
+/* .toggle-action {
+  margin-top: 10px;
+  text-align: center;
+}
+
+.toggle-action span {
+  cursor: pointer;
+  color: #1d2b64;
+} */
+
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.wallet-info {
+  margin-top: 12px;
+  font-family: monospace;
+}
+
+.primary-submit {
+  width: 220px;
+  height: 59px;
+  border-radius: 50px;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  background: #1d2b64;
+  color: #d1c8c8;
+  border: none;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@keyframes fadeInContainer {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-container {
+  animation: fadeInContainer 1s ease-out forwards;
+}
